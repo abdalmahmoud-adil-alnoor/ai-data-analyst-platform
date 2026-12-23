@@ -26,3 +26,8 @@ https://abdalmahmoud-adil-alnoor.github.io/ai-data-analyst-platform/
 ## الإعداد
 
 أعدّ هذا المشروع **Abdalmahmoud**.
+
+
+## Portfolio
+
+Project page: [AI Data Analyst Platform by Abdalmahmoud Adil Alnoor Suliman](https://abdalmahmoud-adil.pages.dev/en/projects/ai-data-analyst-platform/) · [Arabic project page](https://abdalmahmoud-adil.pages.dev/ar/projects/ai-data-analyst-platform/) · [Portfolio](https://abdalmahmoud-adil.pages.dev/en/)
