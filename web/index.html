@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Data Analyst Platform | منصة محلل البيانات</title>
+<meta name="description" content="Upload CSV or Excel and get instant bilingual analysis, charts, insights and reports.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand">
+    <div class="logo">DA</div>
+    <div>
+      <h1 data-en="AI Data Analyst Platform" data-ar="منصة محلل البيانات الذكي">AI Data Analyst Platform</h1>
+      <p data-en="Upload CSV or Excel. Get charts, insights and a report in seconds."
+         data-ar="ارفع ملف CSV أو Excel واحصل على رسوم وملاحظات وتقرير في ثوانٍ.">Upload CSV or Excel. Get charts, insights and a report in seconds.</p>
+    </div>
+  </div>
+  <button id="langToggle" class="ghost">العربية</button>
+</header>
+
+<main>
+  <section class="card upload" id="dropZone">
+    <h2 data-en="1. Add your data" data-ar="1. أضف بياناتك">1. Add your data</h2>
+    <p class="muted" data-en="Drag and drop a file here, or choose one. Your file is analysed on this server only and is not stored."
+       data-ar="اسحب الملف وأفلته هنا أو اختر ملفاً. يتم تحليل ملفك على هذا الخادم فقط ولا يتم حفظه.">Drag and drop a file here, or choose one.</p>
+    <div class="row">
+      <label class="btn" for="fileInput" data-en="Choose CSV / Excel" data-ar="اختر CSV / Excel">Choose CSV / Excel</label>
+      <input type="file" id="fileInput" accept=".csv,.tsv,.xlsx,.xls" hidden>
+      <button class="btn secondary" id="sampleBtn" data-en="Try the synthetic sample" data-ar="جرّب البيانات التجريبية">Try the synthetic sample</button>
+      <span id="fileName" class="muted"></span>
+    </div>
+    <p id="status" class="status" role="status"></p>
+  </section>
+
+  <section id="results" hidden>
+    <div class="kpis" id="kpis"></div>
+
+    <section class="card">
+      <h2 data-en="Key insights" data-ar="أهم الملاحظات">Key insights</h2>
+      <ul id="insights" class="insights"></ul>
+      <div id="qualityNotes" class="muted"></div>
+    </section>
+
+    <section class="grid">
+      <div class="card"><h3 id="histTitle"></h3><canvas id="histChart" height="220"></canvas></div>
+      <div class="card"><h3 id="barTitle"></h3><canvas id="barChart" height="220"></canvas></div>
+      <div class="card"><h3 id="trendTitle"></h3><canvas id="trendChart" height="220"></canvas></div>
+      <div class="card"><h3 id="scatterTitle"></h3><canvas id="scatterChart" height="220"></canvas></div>
+    </section>
+
+    <section class="card">
+      <h2 data-en="Ask your data" data-ar="اسأل بياناتك">Ask your data</h2>
+      <p class="muted" data-en="Examples: average revenue_sar, total revenue_sar by city, متوسط revenue_sar"
+         data-ar="أمثلة: متوسط revenue_sar، مجموع revenue_sar حسب city، average revenue_sar">Examples: average revenue_sar</p>
+      <div class="row">
+        <input id="question" type="text" placeholder="average revenue_sar by city">
+        <button class="btn" id="askBtn" data-en="Ask" data-ar="اسأل">Ask</button>
+      </div>
+      <div id="answer" class="answer"></div>
+    </section>
+
+    <section class="card">
+      <h2 data-en="Column profiles" data-ar="ملف الأعمدة">Column profiles</h2>
+      <div class="tableWrap"><table id="profileTable"></table></div>
+    </section>
+
+    <section class="card">
+      <h2 data-en="Data preview" data-ar="معاينة البيانات">Data preview</h2>
+      <div class="tableWrap"><table id="previewTable"></table></div>
+    </section>
+
+    <section class="card">
+      <h2 data-en="Download report" data-ar="تنزيل التقرير">Download report</h2>
+      <div class="row">
+        <button class="btn" id="reportHtml" data-en="HTML report" data-ar="تقرير HTML">HTML report</button>
+        <button class="btn secondary" id="reportMd" data-en="Markdown report" data-ar="تقرير Markdown">Markdown report</button>
+        <button class="btn secondary" id="reportJson" data-en="JSON results" data-ar="نتائج JSON">JSON results</button>
+      </div>
+    </section>
+  </section>
+</main>
+
+<footer>
+  <p data-en="Open source by Abdalmahmoud Adil Alnoor Suliman, Data Analyst in Riyadh. Rule based assistant: every number is computed from your file, nothing is invented."
+     data-ar="مفتوح المصدر من عبدالمحمود عادل النور سليمان، محلل بيانات في الرياض. مساعد قائم على قواعد واضحة: كل رقم محسوب من ملفك ولا شيء مختلق.">Open source by Abdalmahmoud Adil Alnoor Suliman, Data Analyst in Riyadh.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
